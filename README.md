@@ -2,6 +2,8 @@
 
 A 3D shoe browsing experience built with React Three Fiber. Explore collections of sneakers in an interactive spherical grid with smooth camera animations, shader-driven holographic cards, filtering, and zoom controls.
 
+> **Project Context:** This is a small experimental prototype exploring an interactive 3D product-discovery UI for a sneaker e-commerce concept — built as a modular front-end piece that can be integrated into a larger storefront.
+
 ## Live Preview
 
 **[View Live Demo](https://raghavan05.github.io/Shoe-finder/)**
